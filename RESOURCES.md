@@ -60,7 +60,7 @@ The reference material entries listed in this document are contributions coverin
 
 | Document Title                    | Authors/Contributors | Version | Date Updated | Source/URL               |
 |-----------------------------------|----------------------|---------|--------------|--------------------------|
-|        |         |        |        |        |
+| *Treebind: two-way sync between a Git repository and a Kubernetes volume* | Mohaned Hassan | v0.0.1-alpha.5 | November 2026 | https://github.com/mohanedmoh/treebind |
 
 ## Case Studies
 
